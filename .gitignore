@@ -1,0 +1,5 @@
+health-sync.env
+*.env
+state/
+venv/
+__pycache__/
